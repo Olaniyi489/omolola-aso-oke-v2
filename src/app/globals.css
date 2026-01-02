@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-gold: #c6a87c;
+  --color-brand-blue: #1e3a8a;
+  --color-brand-burgundy: #831843;
+  --font-serif: var(--font-playfair), serif;
+}
+
+
+/* Afrocentric / Premium Base Styles */
+body {
+  background-color: #fcfaf8; /* Warm off-white, like raw cotton/paper */
+  color: #292524; /* Warm dark grey instead of pure black */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.btn-primary {
+  @apply bg-brand-blue text-white px-6 py-3 rounded-none hover:bg-brand-burgundy transition-colors duration-300 uppercase tracking-widest text-sm font-semibold;
+}
+
+.btn-secondary {
+  @apply border border-brand-blue text-brand-blue px-6 py-3 rounded-none hover:bg-brand-blue hover:text-white transition-colors duration-300 uppercase tracking-widest text-sm font-semibold;
+}
